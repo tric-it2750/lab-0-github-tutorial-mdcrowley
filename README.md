@@ -3,7 +3,7 @@
 
 NAME: Matt
 
-S#: (Your S# here)
+S#: (s00818202 Glenn G)
 
 ## 🤓 Course overview and learning outcomes 
 
